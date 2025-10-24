@@ -1,0 +1,4 @@
+name: words
+recipe: lamp
+config:
+  webroot: .
